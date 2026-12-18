@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-deckpulse}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-deckpulse}
+      POSTGRES_DB: ${POSTGRES_DB:-deckpulse}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-deckpulse}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-deckpulse}:${POSTGRES_PASSWORD:-deckpulse}@db:5432/${POSTGRES_DB:-deckpulse}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-deckpulse123}
+      APP_SECRET: ${APP_SECRET:-change-this-secret-in-production}
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:3000}
+      BRAND_NAME: ${BRAND_NAME:-DeckPulse}
+      BRAND_TAGLINE: ${BRAND_TAGLINE:-HTML Proposal & Pitch Tracker}
+      BRAND_SIGNATURE: ${BRAND_SIGNATURE:-Agency Team}
+      ADMIN_NAME: ${ADMIN_NAME:-Admin}
+
+volumes:
+  pgdata:

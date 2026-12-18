@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposal Chiến dịch Tết 2027 · Nexa Coffee</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; color: #0f172a; background: #f8fafc; line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 80px; }
+    .hero { background: linear-gradient(135deg, #1e1b4b, #4338ca); color: #fff; border-radius: 24px; padding: 48px 36px; margin-bottom: 32px; }
+    .tag { display: inline-block; background: rgba(255,255,255,.15); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 14px; }
+    h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.2; margin-bottom: 12px; }
+    .sub { color: rgba(255,255,255,.82); max-width: 620px; font-size: 15px; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 20px; padding: 28px; margin-bottom: 24px; }
+    h2 { font-size: 20px; margin-bottom: 14px; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 16px; }
+    .card { border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; background: #f8fafc; }
+    .card.featured { border: 2px solid #4f46e5; background: #eef2ff; }
+    .price { font-size: 26px; font-weight: 800; color: #4f46e5; margin: 8px 0 12px; }
+    ul { padding-left: 18px; color: #334155; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    .cta-bar { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 14px; cursor: pointer; border: none; }
+    .btn-primary { background: #4f46e5; color: #fff; }
+    .btn-ghost { background: #fff; color: #0f172a; border: 1px solid #cbd5e1; }
+    @media print { .cta-bar { display: none; } body { background: #fff; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero" data-track-section="Giới thiệu chiến dịch">
+      <span class="tag">PROPOSAL MẪU · DECKPULSE DEMO</span>
+      <h1>Đề xuất Chiến dịch Tết 2027 — Nexa Coffee</h1>
+      <p class="sub">Kế hoạch kích hoạt thương hiệu đa điểm chạm tại TP.HCM &amp; Hà Nội, kết hợp trải nghiệm dùng thử sản phẩm và thu thập dữ liệu khách hàng thực tế.</p>
+    </header>
+
+    <section data-track-section="Mục tiêu & KPI">
+      <h2>1. Mục tiêu &amp; KPI cam kết</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Tiếp cận thực tế</h3>
+          <p class="price">50.000+</p>
+          <p>Lượt tiếp cận tại 10 điểm văn phòng &amp; trung tâm thương mại trọng điểm.</p>
+        </div>
+        <div class="card">
+          <h3>Mẫu dùng thử</h3>
+          <p class="price">12.000 ly</p>
+          <p>Tỷ lệ đổi voucher mua hàng mục tiêu đạt 18–22% trong 14 ngày.</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-track-section="Bảng báo giá">
+      <h2>2. Bảng báo giá triển khai</h2>
+      <div class="grid">
+        <div class="card featured">
+          <h3>Gói Tiêu Chuẩn</h3>
+          <p class="price">185.000.000đ</p>
+          <ul>
+            <li>Triển khai 5 điểm trong 10 ngày cao điểm</li>
+            <li>Thiết kế booth, in ấn POSM &amp; nhân sự PG</li>
+            <li>Báo cáo đo lường lưu lượng &amp; hình ảnh nghiệm thu</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Gói Toàn Diện</h3>
+          <p class="price">280.000.000đ</p>
+          <ul>
+            <li>Triển khai 10 điểm trong 14 ngày cao điểm</li>
+            <li>Mini-game QR thu thập lead &amp; gửi voucher tự động</li>
+            <li>Quay dựng 3 video recap + bộ ảnh truyền thông</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cta-bar">
+        <a class="btn btn-primary" href="mailto:hello@youragency.vn?subject=Chot%20Proposal%20Nexa%20Coffee">Liên hệ chốt phương án</a>
+        <button class="btn btn-ghost" type="button" onclick="window.print()">In / Lưu PDF báo giá</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
